@@ -25,3 +25,5 @@ Explain the difference between the methods and explain when you would choose one
 ### Response
 
 Add your response here...
+
+The main difference between indexOf and findIndex lies in how they search through an array. The indexOf method looks for a specific element using strict equality (===) and returns the first index where that element appears, or -1 if it’s not found. It’s best used for simple arrays of primitive values like numbers or strings. In contrast, findIndex uses a callback function that tests each element until it finds one that meets a certain condition. This makes it much more flexible, especially for arrays of objects or when you need custom logic. For example, indexOf could find the position of 'apple' in ['apple', 'banana', 'cherry'], while findIndex could find the first object in an array where item.quantity === 0.
